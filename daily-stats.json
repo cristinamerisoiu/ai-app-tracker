@@ -1,9 +1,4 @@
 {
-  "2026-11-08": {
-    "total": 0,
-    "explicit": 0,
-    "temporal": 0
-  },
   "2026-11-09": {
     "total": 0,
     "explicit": 0,
@@ -145,6 +140,11 @@
     "temporal": 0
   },
   "2026-12-08": {
+    "total": 0,
+    "explicit": 0,
+    "temporal": 0
+  },
+  "2026-12-09": {
     "total": 0,
     "explicit": 0,
     "temporal": 0
